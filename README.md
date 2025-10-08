@@ -1,1 +1,1 @@
-# 25b-team4-hw
+A README file is a text file, usually written in Markdown (.md), that describes a software project, dataset, or other collection of files, acting as an entry point for new users. It typically includes a description of the project's purpose, setup instructions, usage examples, contribution guidelines, and licensing information, providing essential context for anyone interacting with the project. 
